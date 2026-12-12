@@ -126,7 +126,7 @@ class BaseEncoder(nn.Module):
 
             print(" > Partial model initialization.")
             model_dict = self.state_dict()
-            model_dict = set_init_dict(model_dict, state["model"], c)
+            model_dict = set_init_dict(model_dict, state["model"], config)
             self.load_state_dict(model_dict)
             del model_dict
 
